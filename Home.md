@@ -14,5 +14,7 @@ See [Examples and ideas](Examples) for things you can do with PowerOverlay.
 
 See [Invoking](Invoking) for how to launch PowerOverlay and specific options.
 
+See [Design](Design) for details about specific design and implementation choices, limitations and workarounds.
+
 
 
