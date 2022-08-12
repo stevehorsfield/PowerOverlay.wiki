@@ -9,3 +9,7 @@ The following actions are available:
 * [Execute application](ExecuteApp)
 * [Send WM_APPCOMMAND](AppCommand) - Invokes one of several predefined system commands
 * [Perform a sequence of actions](Sequence)
+
+Several actions share some common configuration:
+
+* [Window targeting](WindowTargeting)
