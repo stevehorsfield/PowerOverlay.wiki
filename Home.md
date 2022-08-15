@@ -16,5 +16,5 @@ See [Invoking](Invoking) for how to launch PowerOverlay and specific options.
 
 See [Design](Design) for details about specific design and implementation choices, limitations and workarounds.
 
-
+See [Known issues](KnownIssues) for details on bugs, limitations and unsolved problems.
 
