@@ -6,7 +6,7 @@ There are a few main command groups:
 2. Input injection: send text, keystrokes and mouse activity to a window
 3. Utility: introduce arbitrary delays, sequence actions together
 
-See [Using](Using) for how to use the app in general.
+See [Installing](Installing) and [Using](Using) for how to use the app in general.
 
 See [Actions](Actions) for more details on specific action configuration.
 
